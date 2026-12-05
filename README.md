@@ -47,7 +47,9 @@ Each model sees **only a slice** of the picture (11 stores, nine employees, one 
 ## 🖼️ Figures
 
 ### 1️⃣ Stage 1: Isolation Forest scores by store
-![Isolation Forest anomaly scores by store](img/01_store_isolation_forest_scores.png)
+![Isolation Forest anomaly scores by]
+<img width="989" height="490" alt="1000013379" src="https://github.com/user-attachments/assets/6be6297d-63d1-4b38-99c2-75b471949ade" />
+
 
 - **How to read:** more negative = more isolated from the other stores. 🔴 red = flagged.
 - **What it shows:** store 10 sits at **−0.090**. The gap to the next store (0.000) is the largest on the chart; the other gaps are 0.041 or smaller.
@@ -55,7 +57,9 @@ Each model sees **only a slice** of the picture (11 stores, nine employees, one 
 - **Hypothesis to test:** store 10 is the smallest store in its currency group, so size may be part of the signal. Re-running with **rates instead of totals** will tell whether it stays flagged. 🧪
 
 ### 2️⃣ Stage 2: GMM "Island Risk Map" for store 10
-![GMM island risk map for store 10](img/02_store10_gmm_island_risk_map.png)
+![GMM island risk map for store 10]
+<img width="667" height="534" alt="1000013319" src="https://github.com/user-attachments/assets/7a1f722e-d9df-4523-b68d-b8ca25df2e21" />
+
 
 - **How to read:** distance from the centre = how atypical an employee is within the store.
   - 🏝️ **Island (Islander):** the normal crowd. Five employees.
@@ -65,7 +69,9 @@ Each model sees **only a slice** of the picture (11 stores, nine employees, one 
 - **What it does not show:** this is nine people and three forced clusters, so the rings are a *ranking device*, not a boundary of guilt.
 
 ### 3️⃣ Stage 3: monthly z-score against the store crowd
-![Monthly z-score of employees 121 and 116 versus the store 10 crowd](img/03_store10_monthly_zscore_employees_121_116.png)
+![Monthly z-score of employees 121 and 116 versus the store 10 crowd]
+<img width="857" height="409" alt="1000013378" src="https://github.com/user-attachments/assets/17472b7b-688a-4567-b6f5-69974a3124ae" />
+
 
 - **How to read:** 0 = same as the store average that month. The dashed red line is z = 2.
 - **What it shows:**
