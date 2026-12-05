@@ -47,7 +47,7 @@ Each model sees **only a slice** of the picture (11 stores, nine employees, one 
 ## 🖼️ Figures
 
 ### 1️⃣ Stage 1: Isolation Forest scores by store
-![Isolation Forest anomaly scores by]
+
 <img width="989" height="490" alt="1000013379" src="https://github.com/user-attachments/assets/6be6297d-63d1-4b38-99c2-75b471949ade" />
 
 
@@ -57,7 +57,7 @@ Each model sees **only a slice** of the picture (11 stores, nine employees, one 
 - **Hypothesis to test:** store 10 is the smallest store in its currency group, so size may be part of the signal. Re-running with **rates instead of totals** will tell whether it stays flagged. 🧪
 
 ### 2️⃣ Stage 2: GMM "Island Risk Map" for store 10
-![GMM island risk map for store 10]
+
 <img width="667" height="534" alt="1000013319" src="https://github.com/user-attachments/assets/7a1f722e-d9df-4523-b68d-b8ca25df2e21" />
 
 
@@ -69,7 +69,7 @@ Each model sees **only a slice** of the picture (11 stores, nine employees, one 
 - **What it does not show:** this is nine people and three forced clusters, so the rings are a *ranking device*, not a boundary of guilt.
 
 ### 3️⃣ Stage 3: monthly z-score against the store crowd
-![Monthly z-score of employees 121 and 116 versus the store 10 crowd]
+
 <img width="857" height="409" alt="1000013378" src="https://github.com/user-attachments/assets/17472b7b-688a-4567-b6f5-69974a3124ae" />
 
 
