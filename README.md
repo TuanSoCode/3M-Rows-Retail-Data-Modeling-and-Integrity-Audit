@@ -2,7 +2,7 @@
 
 `pandas` · 🌲 `Isolation Forest` · 🏝️ `Gaussian Mixture` · 📅 monthly z-scores · ~3.49M transaction lines
 
-> 🔬 **Scientist's note.** This is a deliberate first pass. I knew its limits on day one, so the goal was never "catch the culprit". It was to build a screen whose **failure modes I understand**, then tighten it step by step. The data is **simulated practice data** (public Kaggle dataset), so every flag below is a **lead for a human to review, not a verdict about any store or person.**
+> 🔬 **Think like a scientist.** This is a deliberate first pass. I knew its limits on day one, so the goal was never "catch the culprit". It was to build a screen whose **failure modes I understand**, then tighten it step by step. The data is **simulated practice data** (public Kaggle dataset), so every flag below is a **lead for a human to review, not a verdict about any store or person.**
 
 ---
 
